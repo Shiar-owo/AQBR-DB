@@ -11,23 +11,9 @@ LRUEvictor::LRUEvictor(size_t capacity)
 {
 }
 
-void LRUEvictor::pin(core::FrameId id) {
-    m_timestamps.erase(id);
-    m_pinned.insert(id);
-}
-
-void LRUEvictor::unpin(core::FrameId id) {
-    m_pinned.erase(id);
-    m_timestamps[id] = m_clock++;
-}
-
-bool LRUEvictor::hasVictim() const {
-    for (const auto& entry : m_timestamps) {
-        if (m_pinned.find(entry.first) == m_pinned.end()) {
-            return true;
-        }
-    }
-    return false;
+void LRUEvictor::pageAccess(core::FrameId frameId) {
+    m_timestamps.erase(frameId);
+    m_pinned.insert(frameId);
 }
 
 core::FrameId LRUEvictor::chooseVictim() {
@@ -43,6 +29,29 @@ core::FrameId LRUEvictor::chooseVictim() {
         m_timestamps.erase(victim);
     }
     return victim;
+}
+
+void LRUEvictor::frameAdded(core::FrameId frameId) {
+    m_pinned.erase(frameId);
+    m_timestamps[frameId] = m_clock++;
+}
+
+void LRUEvictor::frameRemoved(core::FrameId frameId) {
+    m_timestamps.erase(frameId);
+    m_pinned.erase(frameId);
+}
+
+std::string LRUEvictor::name() const {
+    return "LRU";
+}
+
+bool LRUEvictor::hasVictim() const {
+    for (const auto& entry : m_timestamps) {
+        if (m_pinned.find(entry.first) == m_pinned.end()) {
+            return true;
+        }
+    }
+    return false;
 }
 
 size_t LRUEvictor::size() const {

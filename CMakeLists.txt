@@ -33,5 +33,9 @@ add_executable(aqbrdb_bench_buffer src/bench/bench_buffer_hit_rate.cpp)
 target_include_directories(aqbrdb_bench_buffer PRIVATE ${PROJECT_SOURCE_DIR}/include)
 target_link_libraries(aqbrdb_bench_buffer PRIVATE aqbrdb_cache aqbrdb_io)
 
+add_executable(aqbrdb_bench_aqbr src/bench/bench_aqbr.cpp)
+target_include_directories(aqbrdb_bench_aqbr PRIVATE ${PROJECT_SOURCE_DIR}/include)
+target_link_libraries(aqbrdb_bench_aqbr PRIVATE aqbrdb_cache aqbrdb_io)
+
 enable_testing()
 add_subdirectory(tests)

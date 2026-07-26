@@ -1,4 +1,5 @@
 #include "aqbrdb/cache/page_pool.hpp"
+#include "aqbrdb/cache/lru_evictor.hpp"
 #include "aqbrdb/io/storage_engine.hpp"
 #include <algorithm>
 #include <filesystem>
@@ -35,7 +36,7 @@ int main(int argc, char** argv) {
     std::cout << "benchmark,pool_size,pages,hits,misses,hit_rate\n";
     for (size_t poolSize : poolSizes) {
         StorageEngine disk(dbPath.string());
-        PagePool pool(poolSize, &disk);
+        PagePool pool(poolSize, &disk, std::make_unique<LRUEvictor>(poolSize));
 
         for (int pass = 0; pass < 2; ++pass) {
             for (PageId pageId = 0; pageId < pages; ++pageId) {

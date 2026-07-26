@@ -4,7 +4,7 @@
 #include "aqbrdb/core/types.hpp"
 #include "aqbrdb/io/data_page.hpp"
 #include "aqbrdb/io/storage_engine.hpp"
-#include "aqbrdb/cache/lru_evictor.hpp"
+#include "aqbrdb/cache/replacement_policy.hpp"
 #include <memory>
 #include <unordered_map>
 #include <vector>
@@ -20,7 +20,7 @@ struct BufferSlot {
 
 class PagePool {
 public:
-    PagePool(size_t poolSize, io::StorageEngine* disk);
+    PagePool(size_t poolSize, io::StorageEngine* disk, std::unique_ptr<ReplacementPolicy> policy);
     ~PagePool() = default;
     PagePool(const PagePool&) = delete;
     PagePool& operator=(const PagePool&) = delete;
@@ -40,7 +40,7 @@ public:
     double hitRate() const;
     void resetMetrics();
 
-    void setEvictionPolicy(std::unique_ptr<LRUEvictor> policy);
+    void setEvictionPolicy(std::unique_ptr<ReplacementPolicy> policy);
 
 private:
     core::FrameId findFreeFrame() const;
@@ -51,7 +51,7 @@ private:
     io::StorageEngine* m_disk;
     std::vector<BufferSlot> m_frames;
     std::unordered_map<core::PageId, core::FrameId> m_pageTable;
-    LRUEvictor m_evictor;
+    std::unique_ptr<ReplacementPolicy> m_policy;
     size_t m_cacheHits = 0;
     size_t m_cacheMisses = 0;
 };

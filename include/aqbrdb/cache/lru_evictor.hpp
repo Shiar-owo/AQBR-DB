@@ -2,19 +2,25 @@
 #define AQBRDB_CACHE_LRU_EVICTOR_HPP
 
 #include "aqbrdb/core/types.hpp"
+#include "aqbrdb/cache/replacement_policy.hpp"
 #include <cstdint>
+#include <string>
 #include <unordered_map>
 #include <unordered_set>
 
 namespace aqbrdb::cache {
 
-class LRUEvictor {
+class LRUEvictor : public ReplacementPolicy {
 public:
     explicit LRUEvictor(size_t capacity);
-    void pin(core::FrameId id);
-    void unpin(core::FrameId id);
+
+    void pageAccess(core::FrameId frameId) override;
+    core::FrameId chooseVictim() override;
+    void frameAdded(core::FrameId frameId) override;
+    void frameRemoved(core::FrameId frameId) override;
+    std::string name() const override;
+
     bool hasVictim() const;
-    core::FrameId chooseVictim();
     size_t size() const;
     bool contains(core::FrameId id) const;
 

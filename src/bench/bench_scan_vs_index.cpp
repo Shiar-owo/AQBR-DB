@@ -1,4 +1,5 @@
 #include "aqbrdb/cache/page_pool.hpp"
+#include "aqbrdb/cache/lru_evictor.hpp"
 #include "aqbrdb/exec/disk_table.hpp"
 #include "aqbrdb/exec/index_probe.hpp"
 #include "aqbrdb/exec/table_walker.hpp"
@@ -45,7 +46,7 @@ int main(int argc, char** argv) {
     StorageEngine tableDisk(tablePath.string());
     StorageEngine indexDisk(indexPath.string());
     DiskBackedTable table(&tableDisk);
-    PagePool pool(128, &indexDisk);
+    PagePool pool(128, &indexDisk, std::make_unique<LRUEvictor>(128));
     BTreeIndex index(&pool);
 
     for (size_t i = 0; i < rows; ++i) {

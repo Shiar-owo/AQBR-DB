@@ -1,5 +1,6 @@
 #include <gtest/gtest.h>
 #include "aqbrdb/cache/page_pool.hpp"
+#include "aqbrdb/cache/lru_evictor.hpp"
 #include <filesystem>
 
 using namespace aqbrdb::core;
@@ -25,7 +26,7 @@ TEST(BufferMetricsWeek09Test, CalculaHitRate) {
     cleanup(path);
     StorageEngine disk(path.string());
     PageId pageId = disk.allocatePage();
-    PagePool pool(2, &disk);
+    PagePool pool(2, &disk, std::make_unique<LRUEvictor>(2));
 
     pool.fetchPage(pageId);
     pool.unpinPage(pageId, false);
@@ -43,7 +44,7 @@ TEST(BufferMetricsWeek09Test, ReiniciaMetricas) {
     cleanup(path);
     StorageEngine disk(path.string());
     PageId pageId = disk.allocatePage();
-    PagePool pool(2, &disk);
+    PagePool pool(2, &disk, std::make_unique<LRUEvictor>(2));
 
     pool.fetchPage(pageId);
     pool.unpinPage(pageId, false);

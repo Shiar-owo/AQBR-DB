@@ -1,5 +1,6 @@
 #include <gtest/gtest.h>
 #include "aqbrdb/cache/page_pool.hpp"
+#include "aqbrdb/cache/lru_evictor.hpp"
 #include "aqbrdb/tree/btree_index.hpp"
 #include "aqbrdb/exec/index_probe.hpp"
 #include "aqbrdb/exec/disk_table.hpp"
@@ -36,7 +37,7 @@ TEST(QueryIndexScanTest, BuscaClavePuntualConBPlusTree) {
     };
 
     StorageEngine disk(path.string());
-    PagePool buffer(8, &disk);
+    PagePool buffer(8, &disk, std::make_unique<LRUEvictor>(8));
     BTreeIndex index(&buffer);
     for (size_t i = 0; i < table.size(); ++i) {
         index.insert(table[i].get(0), RecordAddr { static_cast<PageId>(i), 0 });
@@ -61,7 +62,7 @@ TEST(QueryIndexScanTest, RecorreRangoConBPlusTree) {
 
     RowCollection table;
     StorageEngine disk(path.string());
-    PagePool buffer(8, &disk);
+    PagePool buffer(8, &disk, std::make_unique<LRUEvictor>(8));
     BTreeIndex index(&buffer);
 
     for (int i = 0; i < 80; ++i) {
@@ -93,7 +94,7 @@ TEST(QueryIndexScanTest, BuscaClavePuntualEnTablaPersistente) {
     StorageEngine table_disk(table_path.string());
     StorageEngine index_disk(index_path.string());
     DiskBackedTable table(&table_disk);
-    PagePool buffer(8, &index_disk);
+    PagePool buffer(8, &index_disk, std::make_unique<LRUEvictor>(8));
     BTreeIndex index(&buffer);
 
     for (int i = 0; i < 40; ++i) {
@@ -127,7 +128,7 @@ TEST(QueryIndexScanTest, RecorreRangoEnTablaPersistenteTrasReabrir) {
         StorageEngine table_disk(table_path.string());
         StorageEngine index_disk(index_path.string());
         DiskBackedTable table(&table_disk);
-        PagePool buffer(16, &index_disk);
+        PagePool buffer(16, &index_disk, std::make_unique<LRUEvictor>(16));
         BTreeIndex index(&buffer);
 
         for (int i = 0; i < 120; ++i) {
@@ -141,7 +142,7 @@ TEST(QueryIndexScanTest, RecorreRangoEnTablaPersistenteTrasReabrir) {
     StorageEngine table_disk(table_path.string());
     StorageEngine index_disk(index_path.string());
     DiskBackedTable table(&table_disk);
-    PagePool buffer(8, &index_disk);
+    PagePool buffer(8, &index_disk, std::make_unique<LRUEvictor>(8));
     BTreeIndex index(&buffer);
 
     IndexProbe scan(index, table, 45, 54);

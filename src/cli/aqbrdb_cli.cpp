@@ -1,4 +1,5 @@
 #include "aqbrdb/cache/page_pool.hpp"
+#include "aqbrdb/cache/lru_evictor.hpp"
 #include "aqbrdb/exec/disk_table.hpp"
 #include "aqbrdb/exec/index_probe.hpp"
 #include "aqbrdb/tree/btree_index.hpp"
@@ -92,7 +93,7 @@ int cmdInit(const Paths& paths) {
 
     StorageEngine tableDisk(paths.tablePath().string());
     StorageEngine indexDisk(paths.indexPath().string());
-    PagePool pool(64, &indexDisk);
+    PagePool pool(64, &indexDisk, std::make_unique<LRUEvictor>(64));
     BTreeIndex index(&pool);
     pool.flushAll();
     tableDisk.flush();
@@ -109,7 +110,7 @@ int cmdInsert(const Paths& paths, int32_t key, int32_t value) {
     StorageEngine tableDisk(paths.tablePath().string());
     StorageEngine indexDisk(paths.indexPath().string());
     DiskBackedTable table(&tableDisk);
-    PagePool pool(64, &indexDisk);
+    PagePool pool(64, &indexDisk, std::make_unique<LRUEvictor>(64));
     BTreeIndex index(&pool);
 
     RecordAddr rid = table.insert(DataRow{{key, value}});
@@ -127,7 +128,7 @@ int cmdInsertBulk(const Paths& paths, size_t count) {
     StorageEngine tableDisk(paths.tablePath().string());
     StorageEngine indexDisk(paths.indexPath().string());
     DiskBackedTable table(&tableDisk);
-    PagePool pool(128, &indexDisk);
+    PagePool pool(128, &indexDisk, std::make_unique<LRUEvictor>(128));
     BTreeIndex index(&pool);
 
     for (size_t i = 0; i < count; ++i) {
@@ -150,7 +151,7 @@ int cmdFind(const Paths& paths, int32_t key) {
     StorageEngine tableDisk(paths.tablePath().string());
     StorageEngine indexDisk(paths.indexPath().string());
     DiskBackedTable table(&tableDisk);
-    PagePool pool(64, &indexDisk);
+    PagePool pool(64, &indexDisk, std::make_unique<LRUEvictor>(64));
     BTreeIndex index(&pool);
     pool.resetMetrics();
 
@@ -177,7 +178,7 @@ int cmdRange(const Paths& paths, int32_t start, int32_t end) {
     StorageEngine tableDisk(paths.tablePath().string());
     StorageEngine indexDisk(paths.indexPath().string());
     DiskBackedTable table(&tableDisk);
-    PagePool pool(64, &indexDisk);
+    PagePool pool(64, &indexDisk, std::make_unique<LRUEvictor>(64));
     BTreeIndex index(&pool);
     pool.resetMetrics();
 
@@ -204,7 +205,7 @@ int cmdStats(const Paths& paths) {
     StorageEngine tableDisk(paths.tablePath().string());
     StorageEngine indexDisk(paths.indexPath().string());
     DiskBackedTable table(&tableDisk);
-    PagePool pool(64, &indexDisk);
+    PagePool pool(64, &indexDisk, std::make_unique<LRUEvictor>(64));
     BTreeIndex index(&pool);
 
     size_t rows = 0;
@@ -242,7 +243,7 @@ int cmdReopenCheck(const Paths& paths, int32_t key) {
         StorageEngine tableDisk(paths.tablePath().string());
         StorageEngine indexDisk(paths.indexPath().string());
         DiskBackedTable table(&tableDisk);
-        PagePool pool(16, &indexDisk);
+        PagePool pool(16, &indexDisk, std::make_unique<LRUEvictor>(16));
         BTreeIndex index(&pool);
         first = index.search(key);
         if (first.has_value()) {
@@ -256,7 +257,7 @@ int cmdReopenCheck(const Paths& paths, int32_t key) {
         StorageEngine tableDisk(paths.tablePath().string());
         StorageEngine indexDisk(paths.indexPath().string());
         DiskBackedTable table(&tableDisk);
-        PagePool pool(16, &indexDisk);
+        PagePool pool(16, &indexDisk, std::make_unique<LRUEvictor>(16));
         BTreeIndex index(&pool);
         second = index.search(key);
         if (second.has_value()) {

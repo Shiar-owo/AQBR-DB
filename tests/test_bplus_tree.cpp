@@ -1,5 +1,6 @@
 #include <gtest/gtest.h>
 #include "aqbrdb/cache/page_pool.hpp"
+#include "aqbrdb/cache/lru_evictor.hpp"
 #include "aqbrdb/tree/btree_index.hpp"
 #include <filesystem>
 
@@ -26,7 +27,7 @@ TEST(BPlusTreeWeek07Test, InsertaYBuscaClaveEnHojaRaiz) {
     auto path = testPath("aqbrdb_btree_search.db");
     cleanup(path);
     StorageEngine disk(path.string());
-    PagePool pool(4, &disk);
+    PagePool pool(4, &disk, std::make_unique<LRUEvictor>(4));
     BTreeIndex tree(&pool);
 
     tree.insert(10, RecordAddr{1, 2});
@@ -44,7 +45,7 @@ TEST(BPlusTreeWeek07Test, ActualizaRidCuandoLaClaveExiste) {
     auto path = testPath("aqbrdb_btree_update.db");
     cleanup(path);
     StorageEngine disk(path.string());
-    PagePool pool(4, &disk);
+    PagePool pool(4, &disk, std::make_unique<LRUEvictor>(4));
     BTreeIndex tree(&pool);
 
     tree.insert(7, RecordAddr{1, 1});
@@ -61,7 +62,7 @@ TEST(BPlusTreeWeek08Test, SplitDeHojaYRango) {
     auto path = testPath("aqbrdb_btree_range.db");
     cleanup(path);
     StorageEngine disk(path.string());
-    PagePool pool(16, &disk);
+    PagePool pool(16, &disk, std::make_unique<LRUEvictor>(16));
     BTreeIndex tree(&pool);
 
     for (int i = 0; i < 50; ++i) {
@@ -84,7 +85,7 @@ TEST(BPlusTreeWeek10Test, RangoInvertidoRetornaVacio) {
     auto path = testPath("aqbrdb_btree_empty_range.db");
     cleanup(path);
     StorageEngine disk(path.string());
-    PagePool pool(8, &disk);
+    PagePool pool(8, &disk, std::make_unique<LRUEvictor>(8));
     BTreeIndex tree(&pool);
 
     for (int i = 0; i < 10; ++i) {
@@ -103,7 +104,7 @@ TEST(BPlusTreeFinalTest, SplitInternoAlturaMayorADosYPersistencia) {
 
     {
         StorageEngine disk(path.string());
-        PagePool pool(32, &disk);
+        PagePool pool(32, &disk, std::make_unique<LRUEvictor>(32));
         BTreeIndex tree(&pool);
 
         for (int i = 0; i < 3000; ++i) {
@@ -116,7 +117,7 @@ TEST(BPlusTreeFinalTest, SplitInternoAlturaMayorADosYPersistencia) {
 
     {
         StorageEngine disk(path.string());
-        PagePool pool(16, &disk);
+        PagePool pool(16, &disk, std::make_unique<LRUEvictor>(16));
         BTreeIndex reopened(&pool);
 
         EXPECT_GT(reopened.height(), 2u);

@@ -70,7 +70,7 @@ TEST(BufferManagerTest, NewPageAsignaId) {
     auto path = testPath("aqbrdb_buffer_new.db");
     cleanup(path);
     StorageEngine disk(path.string());
-    PagePool pool(2, &disk);
+    PagePool pool(2, &disk, std::make_unique<LRUEvictor>(2));
     PageId pageId = kInvalidPageId;
     DataPage* page = pool.newPage(pageId);
     ASSERT_NE(page, nullptr);
@@ -84,7 +84,7 @@ TEST(BufferManagerTest, FetchPaginaExistente) {
     cleanup(path);
     StorageEngine disk(path.string());
     PageId pageId = disk.allocatePage();
-    PagePool pool(2, &disk);
+    PagePool pool(2, &disk, std::make_unique<LRUEvictor>(2));
     DataPage* page = pool.fetchPage(pageId);
     ASSERT_NE(page, nullptr);
     EXPECT_TRUE(pool.inPool(pageId));
@@ -95,7 +95,7 @@ TEST(BufferManagerTest, EscrituraPersistente) {
     auto path = testPath("aqbrdb_buffer_persist.db");
     cleanup(path);
     StorageEngine disk(path.string());
-    PagePool pool(1, &disk);
+    PagePool pool(1, &disk, std::make_unique<LRUEvictor>(1));
     PageId pageId = kInvalidPageId;
     DataPage* page = pool.newPage(pageId);
     SlotId slot = page->insert("buffer", 6);
@@ -111,7 +111,7 @@ TEST(BufferManagerTest, FramesLibresIniciales) {
     auto path = testPath("aqbrdb_buffer_free.db");
     cleanup(path);
     StorageEngine disk(path.string());
-    PagePool pool(3, &disk);
+    PagePool pool(3, &disk, std::make_unique<LRUEvictor>(3));
     EXPECT_EQ(pool.freeFrames(), 3u);
     PageId pageId = kInvalidPageId;
     pool.newPage(pageId);
@@ -123,7 +123,7 @@ TEST(BufferManagerTest, MultiplesPaginasEnPool) {
     auto path = testPath("aqbrdb_buffer_many.db");
     cleanup(path);
     StorageEngine disk(path.string());
-    PagePool pool(4, &disk);
+    PagePool pool(4, &disk, std::make_unique<LRUEvictor>(4));
     for (int i = 0; i < 4; ++i) {
         PageId pageId = kInvalidPageId;
         pool.newPage(pageId);
@@ -137,7 +137,7 @@ TEST(BufferManagerTest, DesalojoLRUPoolLleno) {
     auto path = testPath("aqbrdb_buffer_lru.db");
     cleanup(path);
     StorageEngine disk(path.string());
-    PagePool pool(2, &disk);
+    PagePool pool(2, &disk, std::make_unique<LRUEvictor>(2));
     PageId first = kInvalidPageId;
     PageId second = kInvalidPageId;
     pool.newPage(first);
@@ -156,7 +156,7 @@ TEST(BufferManagerTest, PoolLlenoSinVictimas) {
     auto path = testPath("aqbrdb_buffer_full.db");
     cleanup(path);
     StorageEngine disk(path.string());
-    PagePool pool(1, &disk);
+    PagePool pool(1, &disk, std::make_unique<LRUEvictor>(1));
     PageId first = kInvalidPageId;
     pool.newPage(first);
     PageId second = kInvalidPageId;
@@ -168,7 +168,7 @@ TEST(BufferManagerTest, FlushPageNoFalla) {
     auto path = testPath("aqbrdb_buffer_flush_page.db");
     cleanup(path);
     StorageEngine disk(path.string());
-    PagePool pool(1, &disk);
+    PagePool pool(1, &disk, std::make_unique<LRUEvictor>(1));
     PageId pageId = kInvalidPageId;
     DataPage* page = pool.newPage(pageId);
     page->insert("flush", 5);
@@ -181,7 +181,7 @@ TEST(BufferManagerTest, FlushAllNoFalla) {
     auto path = testPath("aqbrdb_buffer_flush_all.db");
     cleanup(path);
     StorageEngine disk(path.string());
-    PagePool pool(2, &disk);
+    PagePool pool(2, &disk, std::make_unique<LRUEvictor>(2));
     PageId first = kInvalidPageId;
     PageId second = kInvalidPageId;
     pool.newPage(first)->insert("uno", 3);
@@ -196,7 +196,7 @@ TEST(BufferManagerTest, DeletePaginaLibera) {
     auto path = testPath("aqbrdb_buffer_delete.db");
     cleanup(path);
     StorageEngine disk(path.string());
-    PagePool pool(1, &disk);
+    PagePool pool(1, &disk, std::make_unique<LRUEvictor>(1));
     PageId pageId = kInvalidPageId;
     pool.newPage(pageId);
     pool.unpinPage(pageId, false);
@@ -210,7 +210,7 @@ TEST(BufferManagerTest, UnpinNoEnPoolLanza) {
     auto path = testPath("aqbrdb_buffer_unpin_missing.db");
     cleanup(path);
     StorageEngine disk(path.string());
-    PagePool pool(1, &disk);
+    PagePool pool(1, &disk, std::make_unique<LRUEvictor>(1));
     EXPECT_THROW(pool.unpinPage(99, false), std::runtime_error);
     cleanup(path);
 }

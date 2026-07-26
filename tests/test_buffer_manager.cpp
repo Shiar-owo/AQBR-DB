@@ -35,34 +35,34 @@ TEST(LRUReplacerTest, VictimEnPoolVacio) {
 
 TEST(LRUReplacerTest, UnpinYVictim) {
     LRUEvictor evictor(3);
-    evictor.unpin(0);
-    evictor.unpin(1);
-    evictor.unpin(2);
+    evictor.frameAdded(0);
+    evictor.frameAdded(1);
+    evictor.frameAdded(2);
     EXPECT_EQ(evictor.chooseVictim(), 0);
 }
 
 TEST(LRUReplacerTest, PinNoEsVictima) {
     LRUEvictor evictor(3);
-    evictor.unpin(0);
-    evictor.unpin(1);
-    evictor.pin(0);
+    evictor.frameAdded(0);
+    evictor.frameAdded(1);
+    evictor.pageAccess(0);
     EXPECT_EQ(evictor.chooseVictim(), 1);
     EXPECT_FALSE(evictor.hasVictim());
 }
 
 TEST(LRUReplacerTest, UnpinActualizaOrden) {
     LRUEvictor evictor(3);
-    evictor.unpin(0);
-    evictor.unpin(1);
-    evictor.unpin(0);
+    evictor.frameAdded(0);
+    evictor.frameAdded(1);
+    evictor.frameAdded(0);
     EXPECT_EQ(evictor.chooseVictim(), 1);
 }
 
 TEST(LRUReplacerTest, SizeCorrecto) {
     LRUEvictor evictor(3);
-    evictor.unpin(0);
-    evictor.unpin(1);
-    evictor.pin(0);
+    evictor.frameAdded(0);
+    evictor.frameAdded(1);
+    evictor.pageAccess(0);
     EXPECT_EQ(evictor.size(), 1u);
 }
 

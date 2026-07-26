@@ -4,11 +4,11 @@
 
 namespace aqbrdb::cache {
 
-PagePool::PagePool(size_t poolSize, io::StorageEngine* disk)
+PagePool::PagePool(size_t poolSize, io::StorageEngine* disk, std::unique_ptr<ReplacementPolicy> policy)
     : m_poolSize(poolSize)
     , m_disk(disk)
     , m_frames(poolSize)
-    , m_evictor(poolSize)
+    , m_policy(std::move(policy))
 {
 }
 
@@ -16,7 +16,7 @@ io::DataPage* PagePool::fetchPage(core::PageId pageId) {
     auto it = m_pageTable.find(pageId);
     if (it != m_pageTable.end()) {
         m_cacheHits++;
-        m_evictor.pin(it->second);
+        m_policy->pageAccess(it->second);
         return &m_frames[it->second].page;
     }
     m_cacheMisses++;
@@ -33,7 +33,7 @@ io::DataPage* PagePool::fetchPage(core::PageId pageId) {
     slot.pinCount = 1;
     slot.isDirty = false;
     m_pageTable[pageId] = frameId;
-    m_evictor.pin(frameId);
+    m_policy->pageAccess(frameId);
     return &slot.page;
 }
 
@@ -46,7 +46,7 @@ bool PagePool::unpinPage(core::PageId pageId, bool dirty) {
     if (slot.pinCount > 0) slot.pinCount--;
     if (dirty) slot.isDirty = true;
     if (slot.pinCount == 0) {
-        m_evictor.unpin(it->second);
+        m_policy->frameAdded(it->second);
     }
     return true;
 }
@@ -66,7 +66,7 @@ io::DataPage* PagePool::newPage(core::PageId& outPageId) {
     slot.pinCount = 1;
     slot.isDirty = false;
     m_pageTable[pageId] = frameId;
-    m_evictor.pin(frameId);
+    m_policy->pageAccess(frameId);
     outPageId = pageId;
     return &slot.page;
 }
@@ -93,15 +93,10 @@ bool PagePool::deletePage(core::PageId pageId) {
     auto it = m_pageTable.find(pageId);
     if (it == m_pageTable.end()) return false;
     auto& slot = m_frames[it->second];
+    m_policy->frameRemoved(it->second);
     slot.pageId = core::kInvalidPageId;
     slot.pinCount = 0;
     slot.isDirty = false;
-    m_evictor = LRUEvictor(m_poolSize);
-    for (auto& [pid, fid] : m_pageTable) {
-        if (pid != pageId && m_frames[fid].pinCount == 0) {
-            m_evictor.unpin(fid);
-        }
-    }
     m_pageTable.erase(it);
     return true;
 }
@@ -128,9 +123,9 @@ void PagePool::resetMetrics() {
     m_cacheMisses = 0;
 }
 
-void PagePool::setEvictionPolicy(std::unique_ptr<LRUEvictor> policy) {
+void PagePool::setEvictionPolicy(std::unique_ptr<ReplacementPolicy> policy) {
     if (policy) {
-        m_evictor = std::move(*policy);
+        m_policy = std::move(policy);
     }
 }
 
@@ -142,7 +137,7 @@ core::FrameId PagePool::findFreeFrame() const {
 }
 
 core::FrameId PagePool::findVictimFrame() {
-    core::FrameId victim = m_evictor.chooseVictim();
+    core::FrameId victim = m_policy->chooseVictim();
     if (victim == core::kInvalidFrameId) return core::kInvalidFrameId;
     evictFrame(victim);
     return victim;

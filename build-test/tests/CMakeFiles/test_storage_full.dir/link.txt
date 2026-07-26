@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/test_storage_full.dir/test_storage_full.cpp.o -o test_storage_full  ../src/io/libaqbrdb_io.a ../lib/libgtest_main.a ../lib/libgtest.a 

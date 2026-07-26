@@ -1,0 +1,5 @@
+if(EXISTS "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_bplus_tree[1]_tests.cmake")
+  include("/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_bplus_tree[1]_tests.cmake")
+else()
+  add_test(test_bplus_tree_NOT_BUILT test_bplus_tree_NOT_BUILT)
+endif()

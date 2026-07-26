@@ -1,0 +1,2 @@
+/usr/bin/ar qc libaqbrdb_tree.a CMakeFiles/aqbrdb_tree.dir/btree_index.cpp.o
+/usr/bin/ranlib libaqbrdb_tree.a

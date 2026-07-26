@@ -1,0 +1,5 @@
+add_test([=[BufferMetricsWeek09Test.CalculaHitRate]=]  /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_buffer_metrics [==[--gtest_filter=BufferMetricsWeek09Test.CalculaHitRate]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[BufferMetricsWeek09Test.CalculaHitRate]=]  PROPERTIES WORKING_DIRECTORY /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[BufferMetricsWeek09Test.ReiniciaMetricas]=]  /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_buffer_metrics [==[--gtest_filter=BufferMetricsWeek09Test.ReiniciaMetricas]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[BufferMetricsWeek09Test.ReiniciaMetricas]=]  PROPERTIES WORKING_DIRECTORY /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  test_buffer_metrics_TESTS BufferMetricsWeek09Test.CalculaHitRate BufferMetricsWeek09Test.ReiniciaMetricas)

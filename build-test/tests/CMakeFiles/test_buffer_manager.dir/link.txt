@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/test_buffer_manager.dir/test_buffer_manager.cpp.o -o test_buffer_manager  ../src/cache/libaqbrdb_cache.a ../lib/libgtest_main.a ../src/io/libaqbrdb_io.a ../lib/libgtest.a 

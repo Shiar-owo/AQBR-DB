@@ -1,0 +1,5 @@
+if(EXISTS "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_buffer_manager[1]_tests.cmake")
+  include("/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_buffer_manager[1]_tests.cmake")
+else()
+  add_test(test_buffer_manager_NOT_BUILT test_buffer_manager_NOT_BUILT)
+endif()

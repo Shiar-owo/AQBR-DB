@@ -1,0 +1,5 @@
+add_test([=[QueryWeek11Test.SelectionProjectionVolcano]=]  /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_query_basic [==[--gtest_filter=QueryWeek11Test.SelectionProjectionVolcano]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[QueryWeek11Test.SelectionProjectionVolcano]=]  PROPERTIES WORKING_DIRECTORY /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[QueryWeek11Test.SeqScanLeeDesdePaginasPersistentes]=]  /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_query_basic [==[--gtest_filter=QueryWeek11Test.SeqScanLeeDesdePaginasPersistentes]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[QueryWeek11Test.SeqScanLeeDesdePaginasPersistentes]=]  PROPERTIES WORKING_DIRECTORY /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  test_query_basic_TESTS QueryWeek11Test.SelectionProjectionVolcano QueryWeek11Test.SeqScanLeeDesdePaginasPersistentes)

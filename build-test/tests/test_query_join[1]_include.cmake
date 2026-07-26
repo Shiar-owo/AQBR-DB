@@ -1,0 +1,5 @@
+if(EXISTS "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_query_join[1]_tests.cmake")
+  include("/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_query_join[1]_tests.cmake")
+else()
+  add_test(test_query_join_NOT_BUILT test_query_join_NOT_BUILT)
+endif()

@@ -1,0 +1,1218 @@
+Start testing: Jul 25 22:04 -05
+----------------------------------------------------------
+1/45 Testing: FileWriterTest.CrearArchivoNuevo
+1/45 Test: FileWriterTest.CrearArchivoNuevo
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_storage_full" "--gtest_filter=FileWriterTest.CrearArchivoNuevo" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"FileWriterTest.CrearArchivoNuevo" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = FileWriterTest.CrearArchivoNuevo
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FileWriterTest
+[ RUN      ] FileWriterTest.CrearArchivoNuevo
+[       OK ] FileWriterTest.CrearArchivoNuevo (0 ms)
+[----------] 1 test from FileWriterTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"FileWriterTest.CrearArchivoNuevo" end time: Jul 25 22:04 -05
+"FileWriterTest.CrearArchivoNuevo" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/45 Testing: FileWriterTest.EscrituraPosicionadaYLectura
+2/45 Test: FileWriterTest.EscrituraPosicionadaYLectura
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_storage_full" "--gtest_filter=FileWriterTest.EscrituraPosicionadaYLectura" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"FileWriterTest.EscrituraPosicionadaYLectura" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = FileWriterTest.EscrituraPosicionadaYLectura
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FileWriterTest
+[ RUN      ] FileWriterTest.EscrituraPosicionadaYLectura
+[       OK ] FileWriterTest.EscrituraPosicionadaYLectura (3 ms)
+[----------] 1 test from FileWriterTest (3 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (4 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"FileWriterTest.EscrituraPosicionadaYLectura" end time: Jul 25 22:04 -05
+"FileWriterTest.EscrituraPosicionadaYLectura" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/45 Testing: FileWriterTest.EscrituraEnOffset
+3/45 Test: FileWriterTest.EscrituraEnOffset
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_storage_full" "--gtest_filter=FileWriterTest.EscrituraEnOffset" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"FileWriterTest.EscrituraEnOffset" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = FileWriterTest.EscrituraEnOffset
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FileWriterTest
+[ RUN      ] FileWriterTest.EscrituraEnOffset
+[       OK ] FileWriterTest.EscrituraEnOffset (0 ms)
+[----------] 1 test from FileWriterTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"FileWriterTest.EscrituraEnOffset" end time: Jul 25 22:04 -05
+"FileWriterTest.EscrituraEnOffset" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/45 Testing: FileWriterTest.TamanioArchivoCorrecto
+4/45 Test: FileWriterTest.TamanioArchivoCorrecto
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_storage_full" "--gtest_filter=FileWriterTest.TamanioArchivoCorrecto" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"FileWriterTest.TamanioArchivoCorrecto" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = FileWriterTest.TamanioArchivoCorrecto
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from FileWriterTest
+[ RUN      ] FileWriterTest.TamanioArchivoCorrecto
+[       OK ] FileWriterTest.TamanioArchivoCorrecto (0 ms)
+[----------] 1 test from FileWriterTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"FileWriterTest.TamanioArchivoCorrecto" end time: Jul 25 22:04 -05
+"FileWriterTest.TamanioArchivoCorrecto" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/45 Testing: PageTest.InsertYLeer
+5/45 Test: PageTest.InsertYLeer
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_storage_full" "--gtest_filter=PageTest.InsertYLeer" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"PageTest.InsertYLeer" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = PageTest.InsertYLeer
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PageTest
+[ RUN      ] PageTest.InsertYLeer
+[       OK ] PageTest.InsertYLeer (0 ms)
+[----------] 1 test from PageTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"PageTest.InsertYLeer" end time: Jul 25 22:04 -05
+"PageTest.InsertYLeer" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/45 Testing: PageTest.VariosRegistrosConsecutivos
+6/45 Test: PageTest.VariosRegistrosConsecutivos
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_storage_full" "--gtest_filter=PageTest.VariosRegistrosConsecutivos" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"PageTest.VariosRegistrosConsecutivos" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = PageTest.VariosRegistrosConsecutivos
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PageTest
+[ RUN      ] PageTest.VariosRegistrosConsecutivos
+[       OK ] PageTest.VariosRegistrosConsecutivos (0 ms)
+[----------] 1 test from PageTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"PageTest.VariosRegistrosConsecutivos" end time: Jul 25 22:04 -05
+"PageTest.VariosRegistrosConsecutivos" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/45 Testing: PageTest.EliminarMarcaTombstone
+7/45 Test: PageTest.EliminarMarcaTombstone
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_storage_full" "--gtest_filter=PageTest.EliminarMarcaTombstone" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"PageTest.EliminarMarcaTombstone" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = PageTest.EliminarMarcaTombstone
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PageTest
+[ RUN      ] PageTest.EliminarMarcaTombstone
+[       OK ] PageTest.EliminarMarcaTombstone (0 ms)
+[----------] 1 test from PageTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"PageTest.EliminarMarcaTombstone" end time: Jul 25 22:04 -05
+"PageTest.EliminarMarcaTombstone" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/45 Testing: PageTest.SlotFueraDeRangoLanza
+8/45 Test: PageTest.SlotFueraDeRangoLanza
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_storage_full" "--gtest_filter=PageTest.SlotFueraDeRangoLanza" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"PageTest.SlotFueraDeRangoLanza" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = PageTest.SlotFueraDeRangoLanza
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PageTest
+[ RUN      ] PageTest.SlotFueraDeRangoLanza
+[       OK ] PageTest.SlotFueraDeRangoLanza (0 ms)
+[----------] 1 test from PageTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"PageTest.SlotFueraDeRangoLanza" end time: Jul 25 22:04 -05
+"PageTest.SlotFueraDeRangoLanza" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/45 Testing: PageTest.CompactEliminaTombstones
+9/45 Test: PageTest.CompactEliminaTombstones
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_storage_full" "--gtest_filter=PageTest.CompactEliminaTombstones" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"PageTest.CompactEliminaTombstones" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = PageTest.CompactEliminaTombstones
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PageTest
+[ RUN      ] PageTest.CompactEliminaTombstones
+[       OK ] PageTest.CompactEliminaTombstones (0 ms)
+[----------] 1 test from PageTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"PageTest.CompactEliminaTombstones" end time: Jul 25 22:04 -05
+"PageTest.CompactEliminaTombstones" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/45 Testing: PageTest.SerializacionRoundTrip
+10/45 Test: PageTest.SerializacionRoundTrip
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_storage_full" "--gtest_filter=PageTest.SerializacionRoundTrip" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"PageTest.SerializacionRoundTrip" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = PageTest.SerializacionRoundTrip
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PageTest
+[ RUN      ] PageTest.SerializacionRoundTrip
+[       OK ] PageTest.SerializacionRoundTrip (0 ms)
+[----------] 1 test from PageTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"PageTest.SerializacionRoundTrip" end time: Jul 25 22:04 -05
+"PageTest.SerializacionRoundTrip" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/45 Testing: DiskManagerTest.AllocarYLeer
+11/45 Test: DiskManagerTest.AllocarYLeer
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_storage_full" "--gtest_filter=DiskManagerTest.AllocarYLeer" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"DiskManagerTest.AllocarYLeer" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DiskManagerTest.AllocarYLeer
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DiskManagerTest
+[ RUN      ] DiskManagerTest.AllocarYLeer
+[       OK ] DiskManagerTest.AllocarYLeer (0 ms)
+[----------] 1 test from DiskManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"DiskManagerTest.AllocarYLeer" end time: Jul 25 22:04 -05
+"DiskManagerTest.AllocarYLeer" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/45 Testing: DiskManagerTest.EscribirLeerDatos
+12/45 Test: DiskManagerTest.EscribirLeerDatos
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_storage_full" "--gtest_filter=DiskManagerTest.EscribirLeerDatos" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"DiskManagerTest.EscribirLeerDatos" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DiskManagerTest.EscribirLeerDatos
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DiskManagerTest
+[ RUN      ] DiskManagerTest.EscribirLeerDatos
+[       OK ] DiskManagerTest.EscribirLeerDatos (1 ms)
+[----------] 1 test from DiskManagerTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"DiskManagerTest.EscribirLeerDatos" end time: Jul 25 22:04 -05
+"DiskManagerTest.EscribirLeerDatos" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/45 Testing: DiskManagerTest.PersistenciaTrasReinicio
+13/45 Test: DiskManagerTest.PersistenciaTrasReinicio
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_storage_full" "--gtest_filter=DiskManagerTest.PersistenciaTrasReinicio" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"DiskManagerTest.PersistenciaTrasReinicio" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = DiskManagerTest.PersistenciaTrasReinicio
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from DiskManagerTest
+[ RUN      ] DiskManagerTest.PersistenciaTrasReinicio
+[       OK ] DiskManagerTest.PersistenciaTrasReinicio (0 ms)
+[----------] 1 test from DiskManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"DiskManagerTest.PersistenciaTrasReinicio" end time: Jul 25 22:04 -05
+"DiskManagerTest.PersistenciaTrasReinicio" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/45 Testing: LRUReplacerTest.VictimEnPoolVacio
+14/45 Test: LRUReplacerTest.VictimEnPoolVacio
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_buffer_manager" "--gtest_filter=LRUReplacerTest.VictimEnPoolVacio" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"LRUReplacerTest.VictimEnPoolVacio" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = LRUReplacerTest.VictimEnPoolVacio
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LRUReplacerTest
+[ RUN      ] LRUReplacerTest.VictimEnPoolVacio
+[       OK ] LRUReplacerTest.VictimEnPoolVacio (0 ms)
+[----------] 1 test from LRUReplacerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"LRUReplacerTest.VictimEnPoolVacio" end time: Jul 25 22:04 -05
+"LRUReplacerTest.VictimEnPoolVacio" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/45 Testing: LRUReplacerTest.UnpinYVictim
+15/45 Test: LRUReplacerTest.UnpinYVictim
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_buffer_manager" "--gtest_filter=LRUReplacerTest.UnpinYVictim" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"LRUReplacerTest.UnpinYVictim" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = LRUReplacerTest.UnpinYVictim
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LRUReplacerTest
+[ RUN      ] LRUReplacerTest.UnpinYVictim
+[       OK ] LRUReplacerTest.UnpinYVictim (0 ms)
+[----------] 1 test from LRUReplacerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"LRUReplacerTest.UnpinYVictim" end time: Jul 25 22:04 -05
+"LRUReplacerTest.UnpinYVictim" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/45 Testing: LRUReplacerTest.PinNoEsVictima
+16/45 Test: LRUReplacerTest.PinNoEsVictima
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_buffer_manager" "--gtest_filter=LRUReplacerTest.PinNoEsVictima" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"LRUReplacerTest.PinNoEsVictima" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = LRUReplacerTest.PinNoEsVictima
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LRUReplacerTest
+[ RUN      ] LRUReplacerTest.PinNoEsVictima
+[       OK ] LRUReplacerTest.PinNoEsVictima (0 ms)
+[----------] 1 test from LRUReplacerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"LRUReplacerTest.PinNoEsVictima" end time: Jul 25 22:04 -05
+"LRUReplacerTest.PinNoEsVictima" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/45 Testing: LRUReplacerTest.UnpinActualizaOrden
+17/45 Test: LRUReplacerTest.UnpinActualizaOrden
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_buffer_manager" "--gtest_filter=LRUReplacerTest.UnpinActualizaOrden" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"LRUReplacerTest.UnpinActualizaOrden" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = LRUReplacerTest.UnpinActualizaOrden
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LRUReplacerTest
+[ RUN      ] LRUReplacerTest.UnpinActualizaOrden
+[       OK ] LRUReplacerTest.UnpinActualizaOrden (0 ms)
+[----------] 1 test from LRUReplacerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"LRUReplacerTest.UnpinActualizaOrden" end time: Jul 25 22:04 -05
+"LRUReplacerTest.UnpinActualizaOrden" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/45 Testing: LRUReplacerTest.SizeCorrecto
+18/45 Test: LRUReplacerTest.SizeCorrecto
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_buffer_manager" "--gtest_filter=LRUReplacerTest.SizeCorrecto" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"LRUReplacerTest.SizeCorrecto" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = LRUReplacerTest.SizeCorrecto
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LRUReplacerTest
+[ RUN      ] LRUReplacerTest.SizeCorrecto
+[       OK ] LRUReplacerTest.SizeCorrecto (0 ms)
+[----------] 1 test from LRUReplacerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"LRUReplacerTest.SizeCorrecto" end time: Jul 25 22:04 -05
+"LRUReplacerTest.SizeCorrecto" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/45 Testing: BufferManagerTest.NewPageAsignaId
+19/45 Test: BufferManagerTest.NewPageAsignaId
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_buffer_manager" "--gtest_filter=BufferManagerTest.NewPageAsignaId" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"BufferManagerTest.NewPageAsignaId" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BufferManagerTest.NewPageAsignaId
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BufferManagerTest
+[ RUN      ] BufferManagerTest.NewPageAsignaId
+[       OK ] BufferManagerTest.NewPageAsignaId (0 ms)
+[----------] 1 test from BufferManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BufferManagerTest.NewPageAsignaId" end time: Jul 25 22:04 -05
+"BufferManagerTest.NewPageAsignaId" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/45 Testing: BufferManagerTest.FetchPaginaExistente
+20/45 Test: BufferManagerTest.FetchPaginaExistente
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_buffer_manager" "--gtest_filter=BufferManagerTest.FetchPaginaExistente" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"BufferManagerTest.FetchPaginaExistente" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BufferManagerTest.FetchPaginaExistente
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BufferManagerTest
+[ RUN      ] BufferManagerTest.FetchPaginaExistente
+[       OK ] BufferManagerTest.FetchPaginaExistente (0 ms)
+[----------] 1 test from BufferManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BufferManagerTest.FetchPaginaExistente" end time: Jul 25 22:04 -05
+"BufferManagerTest.FetchPaginaExistente" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/45 Testing: BufferManagerTest.EscrituraPersistente
+21/45 Test: BufferManagerTest.EscrituraPersistente
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_buffer_manager" "--gtest_filter=BufferManagerTest.EscrituraPersistente" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"BufferManagerTest.EscrituraPersistente" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BufferManagerTest.EscrituraPersistente
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BufferManagerTest
+[ RUN      ] BufferManagerTest.EscrituraPersistente
+[       OK ] BufferManagerTest.EscrituraPersistente (0 ms)
+[----------] 1 test from BufferManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BufferManagerTest.EscrituraPersistente" end time: Jul 25 22:04 -05
+"BufferManagerTest.EscrituraPersistente" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/45 Testing: BufferManagerTest.FramesLibresIniciales
+22/45 Test: BufferManagerTest.FramesLibresIniciales
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_buffer_manager" "--gtest_filter=BufferManagerTest.FramesLibresIniciales" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"BufferManagerTest.FramesLibresIniciales" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BufferManagerTest.FramesLibresIniciales
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BufferManagerTest
+[ RUN      ] BufferManagerTest.FramesLibresIniciales
+[       OK ] BufferManagerTest.FramesLibresIniciales (0 ms)
+[----------] 1 test from BufferManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BufferManagerTest.FramesLibresIniciales" end time: Jul 25 22:04 -05
+"BufferManagerTest.FramesLibresIniciales" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/45 Testing: BufferManagerTest.MultiplesPaginasEnPool
+23/45 Test: BufferManagerTest.MultiplesPaginasEnPool
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_buffer_manager" "--gtest_filter=BufferManagerTest.MultiplesPaginasEnPool" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"BufferManagerTest.MultiplesPaginasEnPool" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BufferManagerTest.MultiplesPaginasEnPool
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BufferManagerTest
+[ RUN      ] BufferManagerTest.MultiplesPaginasEnPool
+[       OK ] BufferManagerTest.MultiplesPaginasEnPool (0 ms)
+[----------] 1 test from BufferManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BufferManagerTest.MultiplesPaginasEnPool" end time: Jul 25 22:04 -05
+"BufferManagerTest.MultiplesPaginasEnPool" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/45 Testing: BufferManagerTest.DesalojoLRUPoolLleno
+24/45 Test: BufferManagerTest.DesalojoLRUPoolLleno
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_buffer_manager" "--gtest_filter=BufferManagerTest.DesalojoLRUPoolLleno" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"BufferManagerTest.DesalojoLRUPoolLleno" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BufferManagerTest.DesalojoLRUPoolLleno
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BufferManagerTest
+[ RUN      ] BufferManagerTest.DesalojoLRUPoolLleno
+[       OK ] BufferManagerTest.DesalojoLRUPoolLleno (0 ms)
+[----------] 1 test from BufferManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BufferManagerTest.DesalojoLRUPoolLleno" end time: Jul 25 22:04 -05
+"BufferManagerTest.DesalojoLRUPoolLleno" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/45 Testing: BufferManagerTest.PoolLlenoSinVictimas
+25/45 Test: BufferManagerTest.PoolLlenoSinVictimas
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_buffer_manager" "--gtest_filter=BufferManagerTest.PoolLlenoSinVictimas" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"BufferManagerTest.PoolLlenoSinVictimas" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BufferManagerTest.PoolLlenoSinVictimas
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BufferManagerTest
+[ RUN      ] BufferManagerTest.PoolLlenoSinVictimas
+[       OK ] BufferManagerTest.PoolLlenoSinVictimas (0 ms)
+[----------] 1 test from BufferManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BufferManagerTest.PoolLlenoSinVictimas" end time: Jul 25 22:04 -05
+"BufferManagerTest.PoolLlenoSinVictimas" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/45 Testing: BufferManagerTest.FlushPageNoFalla
+26/45 Test: BufferManagerTest.FlushPageNoFalla
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_buffer_manager" "--gtest_filter=BufferManagerTest.FlushPageNoFalla" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"BufferManagerTest.FlushPageNoFalla" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BufferManagerTest.FlushPageNoFalla
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BufferManagerTest
+[ RUN      ] BufferManagerTest.FlushPageNoFalla
+[       OK ] BufferManagerTest.FlushPageNoFalla (0 ms)
+[----------] 1 test from BufferManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BufferManagerTest.FlushPageNoFalla" end time: Jul 25 22:04 -05
+"BufferManagerTest.FlushPageNoFalla" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/45 Testing: BufferManagerTest.FlushAllNoFalla
+27/45 Test: BufferManagerTest.FlushAllNoFalla
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_buffer_manager" "--gtest_filter=BufferManagerTest.FlushAllNoFalla" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"BufferManagerTest.FlushAllNoFalla" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BufferManagerTest.FlushAllNoFalla
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BufferManagerTest
+[ RUN      ] BufferManagerTest.FlushAllNoFalla
+[       OK ] BufferManagerTest.FlushAllNoFalla (0 ms)
+[----------] 1 test from BufferManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BufferManagerTest.FlushAllNoFalla" end time: Jul 25 22:04 -05
+"BufferManagerTest.FlushAllNoFalla" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/45 Testing: BufferManagerTest.DeletePaginaLibera
+28/45 Test: BufferManagerTest.DeletePaginaLibera
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_buffer_manager" "--gtest_filter=BufferManagerTest.DeletePaginaLibera" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"BufferManagerTest.DeletePaginaLibera" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BufferManagerTest.DeletePaginaLibera
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BufferManagerTest
+[ RUN      ] BufferManagerTest.DeletePaginaLibera
+[       OK ] BufferManagerTest.DeletePaginaLibera (0 ms)
+[----------] 1 test from BufferManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BufferManagerTest.DeletePaginaLibera" end time: Jul 25 22:04 -05
+"BufferManagerTest.DeletePaginaLibera" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/45 Testing: BufferManagerTest.UnpinNoEnPoolLanza
+29/45 Test: BufferManagerTest.UnpinNoEnPoolLanza
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_buffer_manager" "--gtest_filter=BufferManagerTest.UnpinNoEnPoolLanza" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"BufferManagerTest.UnpinNoEnPoolLanza" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BufferManagerTest.UnpinNoEnPoolLanza
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BufferManagerTest
+[ RUN      ] BufferManagerTest.UnpinNoEnPoolLanza
+[       OK ] BufferManagerTest.UnpinNoEnPoolLanza (0 ms)
+[----------] 1 test from BufferManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BufferManagerTest.UnpinNoEnPoolLanza" end time: Jul 25 22:04 -05
+"BufferManagerTest.UnpinNoEnPoolLanza" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/45 Testing: BPlusTreeWeek07Test.InsertaYBuscaClaveEnHojaRaiz
+30/45 Test: BPlusTreeWeek07Test.InsertaYBuscaClaveEnHojaRaiz
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_bplus_tree" "--gtest_filter=BPlusTreeWeek07Test.InsertaYBuscaClaveEnHojaRaiz" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"BPlusTreeWeek07Test.InsertaYBuscaClaveEnHojaRaiz" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BPlusTreeWeek07Test.InsertaYBuscaClaveEnHojaRaiz
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BPlusTreeWeek07Test
+[ RUN      ] BPlusTreeWeek07Test.InsertaYBuscaClaveEnHojaRaiz
+[       OK ] BPlusTreeWeek07Test.InsertaYBuscaClaveEnHojaRaiz (0 ms)
+[----------] 1 test from BPlusTreeWeek07Test (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BPlusTreeWeek07Test.InsertaYBuscaClaveEnHojaRaiz" end time: Jul 25 22:04 -05
+"BPlusTreeWeek07Test.InsertaYBuscaClaveEnHojaRaiz" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/45 Testing: BPlusTreeWeek07Test.ActualizaRidCuandoLaClaveExiste
+31/45 Test: BPlusTreeWeek07Test.ActualizaRidCuandoLaClaveExiste
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_bplus_tree" "--gtest_filter=BPlusTreeWeek07Test.ActualizaRidCuandoLaClaveExiste" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"BPlusTreeWeek07Test.ActualizaRidCuandoLaClaveExiste" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BPlusTreeWeek07Test.ActualizaRidCuandoLaClaveExiste
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BPlusTreeWeek07Test
+[ RUN      ] BPlusTreeWeek07Test.ActualizaRidCuandoLaClaveExiste
+[       OK ] BPlusTreeWeek07Test.ActualizaRidCuandoLaClaveExiste (0 ms)
+[----------] 1 test from BPlusTreeWeek07Test (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BPlusTreeWeek07Test.ActualizaRidCuandoLaClaveExiste" end time: Jul 25 22:04 -05
+"BPlusTreeWeek07Test.ActualizaRidCuandoLaClaveExiste" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/45 Testing: BPlusTreeWeek08Test.SplitDeHojaYRango
+32/45 Test: BPlusTreeWeek08Test.SplitDeHojaYRango
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_bplus_tree" "--gtest_filter=BPlusTreeWeek08Test.SplitDeHojaYRango" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"BPlusTreeWeek08Test.SplitDeHojaYRango" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BPlusTreeWeek08Test.SplitDeHojaYRango
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BPlusTreeWeek08Test
+[ RUN      ] BPlusTreeWeek08Test.SplitDeHojaYRango
+[       OK ] BPlusTreeWeek08Test.SplitDeHojaYRango (1 ms)
+[----------] 1 test from BPlusTreeWeek08Test (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BPlusTreeWeek08Test.SplitDeHojaYRango" end time: Jul 25 22:04 -05
+"BPlusTreeWeek08Test.SplitDeHojaYRango" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/45 Testing: BPlusTreeWeek10Test.RangoInvertidoRetornaVacio
+33/45 Test: BPlusTreeWeek10Test.RangoInvertidoRetornaVacio
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_bplus_tree" "--gtest_filter=BPlusTreeWeek10Test.RangoInvertidoRetornaVacio" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"BPlusTreeWeek10Test.RangoInvertidoRetornaVacio" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BPlusTreeWeek10Test.RangoInvertidoRetornaVacio
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BPlusTreeWeek10Test
+[ RUN      ] BPlusTreeWeek10Test.RangoInvertidoRetornaVacio
+[       OK ] BPlusTreeWeek10Test.RangoInvertidoRetornaVacio (0 ms)
+[----------] 1 test from BPlusTreeWeek10Test (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BPlusTreeWeek10Test.RangoInvertidoRetornaVacio" end time: Jul 25 22:04 -05
+"BPlusTreeWeek10Test.RangoInvertidoRetornaVacio" time elapsed: 00:00:00
+----------------------------------------------------------
+
+34/45 Testing: BPlusTreeFinalTest.SplitInternoAlturaMayorADosYPersistencia
+34/45 Test: BPlusTreeFinalTest.SplitInternoAlturaMayorADosYPersistencia
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_bplus_tree" "--gtest_filter=BPlusTreeFinalTest.SplitInternoAlturaMayorADosYPersistencia" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"BPlusTreeFinalTest.SplitInternoAlturaMayorADosYPersistencia" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BPlusTreeFinalTest.SplitInternoAlturaMayorADosYPersistencia
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BPlusTreeFinalTest
+[ RUN      ] BPlusTreeFinalTest.SplitInternoAlturaMayorADosYPersistencia
+[       OK ] BPlusTreeFinalTest.SplitInternoAlturaMayorADosYPersistencia (37 ms)
+[----------] 1 test from BPlusTreeFinalTest (37 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (37 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"BPlusTreeFinalTest.SplitInternoAlturaMayorADosYPersistencia" end time: Jul 25 22:04 -05
+"BPlusTreeFinalTest.SplitInternoAlturaMayorADosYPersistencia" time elapsed: 00:00:00
+----------------------------------------------------------
+
+35/45 Testing: BufferMetricsWeek09Test.CalculaHitRate
+35/45 Test: BufferMetricsWeek09Test.CalculaHitRate
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_buffer_metrics" "--gtest_filter=BufferMetricsWeek09Test.CalculaHitRate" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"BufferMetricsWeek09Test.CalculaHitRate" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BufferMetricsWeek09Test.CalculaHitRate
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BufferMetricsWeek09Test
+[ RUN      ] BufferMetricsWeek09Test.CalculaHitRate
+[       OK ] BufferMetricsWeek09Test.CalculaHitRate (0 ms)
+[----------] 1 test from BufferMetricsWeek09Test (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BufferMetricsWeek09Test.CalculaHitRate" end time: Jul 25 22:04 -05
+"BufferMetricsWeek09Test.CalculaHitRate" time elapsed: 00:00:00
+----------------------------------------------------------
+
+36/45 Testing: BufferMetricsWeek09Test.ReiniciaMetricas
+36/45 Test: BufferMetricsWeek09Test.ReiniciaMetricas
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_buffer_metrics" "--gtest_filter=BufferMetricsWeek09Test.ReiniciaMetricas" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"BufferMetricsWeek09Test.ReiniciaMetricas" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BufferMetricsWeek09Test.ReiniciaMetricas
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BufferMetricsWeek09Test
+[ RUN      ] BufferMetricsWeek09Test.ReiniciaMetricas
+[       OK ] BufferMetricsWeek09Test.ReiniciaMetricas (0 ms)
+[----------] 1 test from BufferMetricsWeek09Test (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"BufferMetricsWeek09Test.ReiniciaMetricas" end time: Jul 25 22:04 -05
+"BufferMetricsWeek09Test.ReiniciaMetricas" time elapsed: 00:00:00
+----------------------------------------------------------
+
+37/45 Testing: QueryWeek11Test.SelectionProjectionVolcano
+37/45 Test: QueryWeek11Test.SelectionProjectionVolcano
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_query_basic" "--gtest_filter=QueryWeek11Test.SelectionProjectionVolcano" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"QueryWeek11Test.SelectionProjectionVolcano" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = QueryWeek11Test.SelectionProjectionVolcano
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from QueryWeek11Test
+[ RUN      ] QueryWeek11Test.SelectionProjectionVolcano
+[       OK ] QueryWeek11Test.SelectionProjectionVolcano (0 ms)
+[----------] 1 test from QueryWeek11Test (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"QueryWeek11Test.SelectionProjectionVolcano" end time: Jul 25 22:04 -05
+"QueryWeek11Test.SelectionProjectionVolcano" time elapsed: 00:00:00
+----------------------------------------------------------
+
+38/45 Testing: QueryWeek11Test.SeqScanLeeDesdePaginasPersistentes
+38/45 Test: QueryWeek11Test.SeqScanLeeDesdePaginasPersistentes
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_query_basic" "--gtest_filter=QueryWeek11Test.SeqScanLeeDesdePaginasPersistentes" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"QueryWeek11Test.SeqScanLeeDesdePaginasPersistentes" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = QueryWeek11Test.SeqScanLeeDesdePaginasPersistentes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from QueryWeek11Test
+[ RUN      ] QueryWeek11Test.SeqScanLeeDesdePaginasPersistentes
+[       OK ] QueryWeek11Test.SeqScanLeeDesdePaginasPersistentes (4 ms)
+[----------] 1 test from QueryWeek11Test (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (4 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"QueryWeek11Test.SeqScanLeeDesdePaginasPersistentes" end time: Jul 25 22:04 -05
+"QueryWeek11Test.SeqScanLeeDesdePaginasPersistentes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+39/45 Testing: QueryWeek12Test.NestedLoopJoin
+39/45 Test: QueryWeek12Test.NestedLoopJoin
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_query_join" "--gtest_filter=QueryWeek12Test.NestedLoopJoin" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"QueryWeek12Test.NestedLoopJoin" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = QueryWeek12Test.NestedLoopJoin
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from QueryWeek12Test
+[ RUN      ] QueryWeek12Test.NestedLoopJoin
+[       OK ] QueryWeek12Test.NestedLoopJoin (0 ms)
+[----------] 1 test from QueryWeek12Test (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"QueryWeek12Test.NestedLoopJoin" end time: Jul 25 22:04 -05
+"QueryWeek12Test.NestedLoopJoin" time elapsed: 00:00:00
+----------------------------------------------------------
+
+40/45 Testing: QueryWeek13Test.ExternalMergeSortOrdenaPorColumna
+40/45 Test: QueryWeek13Test.ExternalMergeSortOrdenaPorColumna
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_query_sort" "--gtest_filter=QueryWeek13Test.ExternalMergeSortOrdenaPorColumna" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"QueryWeek13Test.ExternalMergeSortOrdenaPorColumna" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = QueryWeek13Test.ExternalMergeSortOrdenaPorColumna
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from QueryWeek13Test
+[ RUN      ] QueryWeek13Test.ExternalMergeSortOrdenaPorColumna
+[       OK ] QueryWeek13Test.ExternalMergeSortOrdenaPorColumna (0 ms)
+[----------] 1 test from QueryWeek13Test (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"QueryWeek13Test.ExternalMergeSortOrdenaPorColumna" end time: Jul 25 22:04 -05
+"QueryWeek13Test.ExternalMergeSortOrdenaPorColumna" time elapsed: 00:00:00
+----------------------------------------------------------
+
+41/45 Testing: QueryWeek13Test.ExternalMergeSortUsaRunsTemporales
+41/45 Test: QueryWeek13Test.ExternalMergeSortUsaRunsTemporales
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_query_sort" "--gtest_filter=QueryWeek13Test.ExternalMergeSortUsaRunsTemporales" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"QueryWeek13Test.ExternalMergeSortUsaRunsTemporales" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = QueryWeek13Test.ExternalMergeSortUsaRunsTemporales
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from QueryWeek13Test
+[ RUN      ] QueryWeek13Test.ExternalMergeSortUsaRunsTemporales
+[       OK ] QueryWeek13Test.ExternalMergeSortUsaRunsTemporales (1 ms)
+[----------] 1 test from QueryWeek13Test (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"QueryWeek13Test.ExternalMergeSortUsaRunsTemporales" end time: Jul 25 22:04 -05
+"QueryWeek13Test.ExternalMergeSortUsaRunsTemporales" time elapsed: 00:00:00
+----------------------------------------------------------
+
+42/45 Testing: QueryIndexScanTest.BuscaClavePuntualConBPlusTree
+42/45 Test: QueryIndexScanTest.BuscaClavePuntualConBPlusTree
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_query_index" "--gtest_filter=QueryIndexScanTest.BuscaClavePuntualConBPlusTree" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"QueryIndexScanTest.BuscaClavePuntualConBPlusTree" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = QueryIndexScanTest.BuscaClavePuntualConBPlusTree
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from QueryIndexScanTest
+[ RUN      ] QueryIndexScanTest.BuscaClavePuntualConBPlusTree
+[       OK ] QueryIndexScanTest.BuscaClavePuntualConBPlusTree (0 ms)
+[----------] 1 test from QueryIndexScanTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"QueryIndexScanTest.BuscaClavePuntualConBPlusTree" end time: Jul 25 22:04 -05
+"QueryIndexScanTest.BuscaClavePuntualConBPlusTree" time elapsed: 00:00:00
+----------------------------------------------------------
+
+43/45 Testing: QueryIndexScanTest.RecorreRangoConBPlusTree
+43/45 Test: QueryIndexScanTest.RecorreRangoConBPlusTree
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_query_index" "--gtest_filter=QueryIndexScanTest.RecorreRangoConBPlusTree" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"QueryIndexScanTest.RecorreRangoConBPlusTree" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = QueryIndexScanTest.RecorreRangoConBPlusTree
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from QueryIndexScanTest
+[ RUN      ] QueryIndexScanTest.RecorreRangoConBPlusTree
+[       OK ] QueryIndexScanTest.RecorreRangoConBPlusTree (1 ms)
+[----------] 1 test from QueryIndexScanTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"QueryIndexScanTest.RecorreRangoConBPlusTree" end time: Jul 25 22:04 -05
+"QueryIndexScanTest.RecorreRangoConBPlusTree" time elapsed: 00:00:00
+----------------------------------------------------------
+
+44/45 Testing: QueryIndexScanTest.BuscaClavePuntualEnTablaPersistente
+44/45 Test: QueryIndexScanTest.BuscaClavePuntualEnTablaPersistente
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_query_index" "--gtest_filter=QueryIndexScanTest.BuscaClavePuntualEnTablaPersistente" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"QueryIndexScanTest.BuscaClavePuntualEnTablaPersistente" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = QueryIndexScanTest.BuscaClavePuntualEnTablaPersistente
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from QueryIndexScanTest
+[ RUN      ] QueryIndexScanTest.BuscaClavePuntualEnTablaPersistente
+[       OK ] QueryIndexScanTest.BuscaClavePuntualEnTablaPersistente (2 ms)
+[----------] 1 test from QueryIndexScanTest (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"QueryIndexScanTest.BuscaClavePuntualEnTablaPersistente" end time: Jul 25 22:04 -05
+"QueryIndexScanTest.BuscaClavePuntualEnTablaPersistente" time elapsed: 00:00:00
+----------------------------------------------------------
+
+45/45 Testing: QueryIndexScanTest.RecorreRangoEnTablaPersistenteTrasReabrir
+45/45 Test: QueryIndexScanTest.RecorreRangoEnTablaPersistenteTrasReabrir
+Command: "/home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_query_index" "--gtest_filter=QueryIndexScanTest.RecorreRangoEnTablaPersistenteTrasReabrir" "--gtest_also_run_disabled_tests"
+Directory: /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests
+"QueryIndexScanTest.RecorreRangoEnTablaPersistenteTrasReabrir" start time: Jul 25 22:04 -05
+Output:
+----------------------------------------------------------
+Running main() from /home/alexowo/UNSA/Proyectos/DinoDB/build-test/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = QueryIndexScanTest.RecorreRangoEnTablaPersistenteTrasReabrir
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from QueryIndexScanTest
+[ RUN      ] QueryIndexScanTest.RecorreRangoEnTablaPersistenteTrasReabrir
+[       OK ] QueryIndexScanTest.RecorreRangoEnTablaPersistenteTrasReabrir (4 ms)
+[----------] 1 test from QueryIndexScanTest (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (4 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"QueryIndexScanTest.RecorreRangoEnTablaPersistenteTrasReabrir" end time: Jul 25 22:04 -05
+"QueryIndexScanTest.RecorreRangoEnTablaPersistenteTrasReabrir" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jul 25 22:04 -05

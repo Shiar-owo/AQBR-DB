@@ -1,0 +1,5 @@
+add_test([=[QueryWeek13Test.ExternalMergeSortOrdenaPorColumna]=]  /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_query_sort [==[--gtest_filter=QueryWeek13Test.ExternalMergeSortOrdenaPorColumna]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[QueryWeek13Test.ExternalMergeSortOrdenaPorColumna]=]  PROPERTIES WORKING_DIRECTORY /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[QueryWeek13Test.ExternalMergeSortUsaRunsTemporales]=]  /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests/test_query_sort [==[--gtest_filter=QueryWeek13Test.ExternalMergeSortUsaRunsTemporales]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[QueryWeek13Test.ExternalMergeSortUsaRunsTemporales]=]  PROPERTIES WORKING_DIRECTORY /home/alexowo/UNSA/Proyectos/DinoDB/build-test/tests SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  test_query_sort_TESTS QueryWeek13Test.ExternalMergeSortOrdenaPorColumna QueryWeek13Test.ExternalMergeSortUsaRunsTemporales)

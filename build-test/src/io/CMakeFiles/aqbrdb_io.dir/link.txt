@@ -1,0 +1,2 @@
+/usr/bin/ar qc libaqbrdb_io.a CMakeFiles/aqbrdb_io.dir/disk_access.cpp.o CMakeFiles/aqbrdb_io.dir/data_page.cpp.o CMakeFiles/aqbrdb_io.dir/storage_engine.cpp.o
+/usr/bin/ranlib libaqbrdb_io.a

@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/aqbrdb_cli.dir/src/cli/aqbrdb_cli.cpp.o -o aqbrdb_cli  src/exec/libaqbrdb_exec.a src/tree/libaqbrdb_tree.a src/cache/libaqbrdb_cache.a src/io/libaqbrdb_io.a 

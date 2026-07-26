@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/test_query_basic.dir/test_query_basic.cpp.o -o test_query_basic  ../src/exec/libaqbrdb_exec.a ../lib/libgtest_main.a ../src/tree/libaqbrdb_tree.a ../src/cache/libaqbrdb_cache.a ../src/io/libaqbrdb_io.a ../lib/libgtest.a 

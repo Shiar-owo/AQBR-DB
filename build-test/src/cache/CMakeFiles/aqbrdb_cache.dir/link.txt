@@ -1,0 +1,2 @@
+/usr/bin/ar qc libaqbrdb_cache.a CMakeFiles/aqbrdb_cache.dir/lru_evictor.cpp.o CMakeFiles/aqbrdb_cache.dir/page_pool.cpp.o
+/usr/bin/ranlib libaqbrdb_cache.a

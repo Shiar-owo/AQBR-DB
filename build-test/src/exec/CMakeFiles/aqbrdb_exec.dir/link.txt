@@ -1,0 +1,2 @@
+/usr/bin/ar qc libaqbrdb_exec.a CMakeFiles/aqbrdb_exec.dir/table_walker.cpp.o CMakeFiles/aqbrdb_exec.dir/disk_table.cpp.o CMakeFiles/aqbrdb_exec.dir/filter_step.cpp.o CMakeFiles/aqbrdb_exec.dir/column_picker.cpp.o CMakeFiles/aqbrdb_exec.dir/join_matcher.cpp.o CMakeFiles/aqbrdb_exec.dir/disk_sorter.cpp.o CMakeFiles/aqbrdb_exec.dir/index_probe.cpp.o
+/usr/bin/ranlib libaqbrdb_exec.a

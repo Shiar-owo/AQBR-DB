@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/aqbrdb_bench_scan_vs_index.dir/src/bench/bench_scan_vs_index.cpp.o -o aqbrdb_bench_scan_vs_index  src/exec/libaqbrdb_exec.a src/tree/libaqbrdb_tree.a src/cache/libaqbrdb_cache.a src/io/libaqbrdb_io.a 

@@ -33,19 +33,16 @@ private:
     };
 
     double recencyScore(int lastAccess, int currentTime) const;
-    double frequencyScore(int count, int maxCount) const;
+    double frequencyScore(int count) const;
     double sequentialScore(core::FrameId frameId) const;
     double calculatePriority(core::FrameId frameId);
     void updateRecentWindow(core::FrameId frameId);
-    void rebuildMaxCount();
 
     size_t m_capacity;
     double m_alpha;
     double m_beta;
     double m_gamma;
     int m_clock = 0;
-    int m_maxCount = 0;
-    bool m_maxCountDirty = false;
 
     std::unordered_map<core::FrameId, PageStats> m_stats;
     std::unordered_map<core::FrameId, bool> m_pins;
@@ -53,6 +50,8 @@ private:
     std::unordered_set<core::FrameId> m_recentSet;
 
     static constexpr size_t kWindowSize = 20;
+    static constexpr size_t kMaxSample = 50;
+    static constexpr double kPriorityThreshold = 0.05;
 };
 
 } // namespace aqbrdb::cache

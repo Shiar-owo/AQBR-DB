@@ -1,6 +1,7 @@
 # Compilación
 build/
 build-local/
+build-*/
 cmake-build-*/
 *.o
 *.a

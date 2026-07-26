@@ -17,9 +17,12 @@ AQBREvictor::AQBREvictor(size_t capacity, double alpha, double beta, double gamm
 void AQBREvictor::pageAccess(core::FrameId frameId) {
     auto& stat = m_stats[frameId];
     stat.accessCount++;
+    if (stat.accessCount > m_maxCount) {
+        m_maxCount = stat.accessCount;
+    }
     stat.lastAccessTime = m_clock++;
     m_pins[frameId] = true;
-    updateSequentialWindow(frameId);
+    updateRecentWindow(frameId);
 }
 
 core::FrameId AQBREvictor::chooseVictim() {
@@ -52,6 +55,10 @@ void AQBREvictor::frameAdded(core::FrameId frameId) {
 }
 
 void AQBREvictor::frameRemoved(core::FrameId frameId) {
+    auto it = m_stats.find(frameId);
+    if (it != m_stats.end() && it->second.accessCount >= m_maxCount) {
+        m_maxCountDirty = true;
+    }
     m_pins.erase(frameId);
     m_stats.erase(frameId);
 }
@@ -70,7 +77,10 @@ void AQBREvictor::clearStats() {
     m_stats.clear();
     m_pins.clear();
     m_clock = 0;
-    m_sequentialWindow.clear();
+    m_maxCount = 0;
+    m_maxCountDirty = false;
+    m_recentQueue.clear();
+    m_recentSet.clear();
 }
 
 double AQBREvictor::recencyScore(int lastAccess, int currentTime) const {
@@ -82,44 +92,48 @@ double AQBREvictor::frequencyScore(int count, int maxCount) const {
     return static_cast<double>(count) / maxCount;
 }
 
-double AQBREvictor::sequentialScore() const {
-    if (m_sequentialWindow.size() < 2) return 0.0;
-
-    int sequentialTransitions = 0;
-    int totalTransitions = static_cast<int>(m_sequentialWindow.size()) - 1;
-
-    for (size_t i = 1; i < m_sequentialWindow.size(); ++i) {
-        if (m_sequentialWindow[i] == m_sequentialWindow[i - 1] + 1) {
-            sequentialTransitions++;
-        }
-    }
-
-    return static_cast<double>(sequentialTransitions) / totalTransitions;
+double AQBREvictor::sequentialScore(core::FrameId frameId) const {
+    if (m_recentSet.empty()) return 0.0;
+    int neighbors = 0;
+    if (m_recentSet.find(frameId - 1) != m_recentSet.end()) ++neighbors;
+    if (m_recentSet.find(frameId + 1) != m_recentSet.end()) ++neighbors;
+    return neighbors / 2.0;
 }
 
 double AQBREvictor::calculatePriority(core::FrameId frameId) {
     auto it = m_stats.find(frameId);
     if (it == m_stats.end()) return 0.0;
 
-    auto& stat = it->second;
-
-    int maxCount = 1;
-    for (const auto& entry : m_stats) {
-        maxCount = std::max(maxCount, entry.second.accessCount);
+    if (m_maxCountDirty) {
+        rebuildMaxCount();
     }
 
+    auto& stat = it->second;
     double rec = recencyScore(stat.lastAccessTime, m_clock);
-    double freq = frequencyScore(stat.accessCount, maxCount);
-    double seq = sequentialScore();
+    double freq = frequencyScore(stat.accessCount, m_maxCount);
+    double seq = sequentialScore(frameId);
 
     return m_alpha * rec + m_beta * freq + m_gamma * seq;
 }
 
-void AQBREvictor::updateSequentialWindow(core::FrameId frameId) {
-    m_sequentialWindow.push_back(frameId);
-    if (m_sequentialWindow.size() > kWindowSize) {
-        m_sequentialWindow.pop_front();
+void AQBREvictor::updateRecentWindow(core::FrameId frameId) {
+    m_recentSet.insert(frameId);
+    m_recentQueue.push_back(frameId);
+    if (m_recentQueue.size() > kWindowSize) {
+        core::FrameId old = m_recentQueue.front();
+        m_recentQueue.pop_front();
+        m_recentSet.erase(old);
     }
+}
+
+void AQBREvictor::rebuildMaxCount() {
+    m_maxCount = 1;
+    for (const auto& entry : m_stats) {
+        if (entry.second.accessCount > m_maxCount) {
+            m_maxCount = entry.second.accessCount;
+        }
+    }
+    m_maxCountDirty = false;
 }
 
 } // namespace aqbrdb::cache

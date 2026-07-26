@@ -64,6 +64,44 @@ Workload makeRand(size_t n) {
     return w;
 }
 
+Workload makeSeqLoop(size_t n) {
+    Workload w;
+    w.name = "seq_loop";
+    w.accesses.reserve(n * 5 + 5);
+    for (int scan = 0; scan < 5; ++scan) {
+        for (size_t i = 0; i < n; ++i) w.accesses.push_back(static_cast<PageId>(i));
+    }
+    for (int i = 0; i < 5; ++i) w.accesses.push_back(42);
+    return w;
+}
+
+Workload makeCluster(size_t n) {
+    Workload w;
+    w.name = "cluster";
+    w.accesses.resize(n);
+    std::mt19937 rng(42);
+    for (size_t i = 0; i < n; ++i) {
+        if (rng() % 100 < 80) {
+            w.accesses[i] = static_cast<PageId>(rng() % 100);
+        } else {
+            w.accesses[i] = static_cast<PageId>(100 + (rng() % (n - 100)));
+        }
+    }
+    return w;
+}
+
+Workload makeScanMix(size_t n) {
+    Workload w;
+    w.name = "scan_mix";
+    std::mt19937 rng(42);
+    size_t scanSize = 200;
+    w.accesses.reserve(scanSize * 2 + 10);
+    for (size_t i = 0; i < scanSize; ++i) w.accesses.push_back(static_cast<PageId>(i));
+    for (int i = 0; i < 10; ++i) w.accesses.push_back(static_cast<PageId>(rng() % n));
+    for (size_t i = 0; i < scanSize; ++i) w.accesses.push_back(static_cast<PageId>(i));
+    return w;
+}
+
 struct BenchResult {
     size_t hits = 0;
     size_t misses = 0;
@@ -104,7 +142,7 @@ std::unique_ptr<ReplacementPolicy> makeClock(size_t cap) {
     return std::make_unique<ClockEvictor>(cap);
 }
 std::unique_ptr<ReplacementPolicy> makeAQBR(size_t cap) {
-    return std::make_unique<AQBREvictor>(cap, 0.5, 0.3, 0.2);
+    return std::make_unique<AQBREvictor>(cap);
 }
 
 struct AlgoEntry {
@@ -146,6 +184,9 @@ int main() {
     workloads.push_back(makeRep(kNumPages));
     workloads.push_back(makeMix(kNumPages));
     workloads.push_back(makeRand(kNumPages));
+    workloads.push_back(makeSeqLoop(kNumPages));
+    workloads.push_back(makeCluster(kNumPages));
+    workloads.push_back(makeScanMix(kNumPages));
 
     std::cout << "algo,workload,buffer_size,hit_rate,misses,reads,replacements,time_us\n";
 

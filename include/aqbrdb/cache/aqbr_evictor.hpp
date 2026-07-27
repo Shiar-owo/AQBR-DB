@@ -6,15 +6,16 @@
 #include <deque>
 #include <string>
 #include <unordered_map>
+#include <unordered_set>
 
 namespace aqbrdb::cache {
 
 class AQBREvictor : public ReplacementPolicy {
 public:
     explicit AQBREvictor(size_t capacity,
-                         double alpha = 0.5,
+                         double alpha = 0.3,
                          double beta = 0.3,
-                         double gamma = 0.2);
+                         double gamma = 0.4);
 
     void pageAccess(core::FrameId frameId) override;
     core::FrameId chooseVictim() override;
@@ -29,15 +30,13 @@ private:
     struct PageStats {
         int accessCount = 0;
         int lastAccessTime = 0;
-        double cachedPriority = 0.0;
-        bool dirtyPriority = true;
     };
 
     double recencyScore(int lastAccess, int currentTime) const;
-    double frequencyScore(int count, int maxCount) const;
-    double sequentialScore() const;
+    double frequencyScore(int count) const;
+    double sequentialScore(core::FrameId frameId) const;
     double calculatePriority(core::FrameId frameId);
-    void updateSequentialWindow(core::FrameId frameId);
+    void updateRecentWindow(core::FrameId frameId);
 
     size_t m_capacity;
     double m_alpha;
@@ -47,9 +46,12 @@ private:
 
     std::unordered_map<core::FrameId, PageStats> m_stats;
     std::unordered_map<core::FrameId, bool> m_pins;
-    std::deque<core::FrameId> m_sequentialWindow;
+    std::deque<core::FrameId> m_recentQueue;
+    std::unordered_set<core::FrameId> m_recentSet;
 
     static constexpr size_t kWindowSize = 20;
+    static constexpr size_t kMaxSample = 50;
+    static constexpr double kPriorityThreshold = 0.05;
 };
 
 } // namespace aqbrdb::cache

@@ -162,6 +162,8 @@ PlanBuilder::Result PlanBuilder::executeCreateIndex(const CreateIndexStmt& stmt)
         }
     }
 
+    m_catalog->getPool(stmt.tableName)->flushAll();
+
     return Result{nullptr, {}, "Index created on " + stmt.tableName + "(" + stmt.columnName + ")", 0};
 }
 

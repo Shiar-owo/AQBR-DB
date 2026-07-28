@@ -379,9 +379,9 @@ int cmdRepl(int argc, char** argv) {
     std::string buffer;
     while (true) {
         if (buffer.empty()) {
-            std::cout << "sql> ";
+            std::cout << "sql> " << std::flush;
         } else {
-            std::cout << "  -> ";
+            std::cout << "  -> " << std::flush;
         }
 
         if (!std::getline(std::cin, line)) break;

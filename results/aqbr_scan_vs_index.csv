@@ -1,0 +1,16 @@
+benchmark,rows,target,scan_us,index_us,buffer_hits,buffer_misses,hit_rate
+scan_vs_index,100,25,98,15,4,0,1
+scan_vs_index,100,50,235,25,4,0,1
+scan_vs_index,100,75,461,44,4,0,1
+scan_vs_index,1000,250,1065,34,4,0,1
+scan_vs_index,1000,500,1060,12,4,0,1
+scan_vs_index,1000,750,1648,13,4,0,1
+scan_vs_index,5000,1250,2886,51,4,2,0.666667
+scan_vs_index,5000,2500,5126,42,5,1,0.833333
+scan_vs_index,5000,3750,7619,21,6,0,1
+scan_vs_index,10000,2500,5108,43,4,2,0.666667
+scan_vs_index,10000,5000,11453,61,4,2,0.666667
+scan_vs_index,10000,7500,15728,49,5,1,0.833333
+scan_vs_index,50000,12500,26263,79,5,3,0.625
+scan_vs_index,50000,25000,58553,69,6,2,0.75
+scan_vs_index,50000,37500,75883,62,6,2,0.75

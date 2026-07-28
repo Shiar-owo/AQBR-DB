@@ -4,6 +4,7 @@
 #include "aqbrdb/sql/catalog.hpp"
 #include "aqbrdb/sql/plan_builder.hpp"
 #include "aqbrdb/exec/query_step.hpp"
+#include <atomic>
 #include <filesystem>
 
 using namespace aqbrdb::sql;
@@ -12,11 +13,9 @@ using namespace aqbrdb::exec;
 namespace {
 
 std::string testDir() {
-    return (std::filesystem::temp_directory_path() / "aqbrdb_sql_test").string();
-}
-
-void cleanup() {
-    std::filesystem::remove_all(testDir());
+    static std::atomic<size_t> counter{0};
+    size_t id = counter++;
+    return (std::filesystem::temp_directory_path() / ("aqbrdb_sql_test_" + std::to_string(id))).string();
 }
 
 std::vector<DataRow> collectRows(QueryStep& plan) {
@@ -197,14 +196,17 @@ TEST(SQLParserTest, ParsesDropTable) {
 class SQLExecutionTest : public ::testing::Test {
 protected:
     void SetUp() override {
-        cleanup();
-        catalog = std::make_unique<Catalog>(testDir());
+        m_dir = testDir();
+        catalog = std::make_unique<Catalog>(m_dir);
     }
 
     void TearDown() override {
         catalog.reset();
-        cleanup();
+        std::error_code ec;
+        std::filesystem::remove_all(m_dir, ec);
     }
+
+    std::string m_dir;
 
     void exec(const std::string& sql) {
         Lexer lexer(sql);

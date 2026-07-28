@@ -16,10 +16,11 @@ add_subdirectory(src/io)
 add_subdirectory(src/cache)
 add_subdirectory(src/tree)
 add_subdirectory(src/exec)
+add_subdirectory(src/sql)
 
 add_executable(aqbrdb_cli src/cli/aqbrdb_cli.cpp)
 target_include_directories(aqbrdb_cli PRIVATE ${PROJECT_SOURCE_DIR}/include)
-target_link_libraries(aqbrdb_cli PRIVATE aqbrdb_exec aqbrdb_tree aqbrdb_cache aqbrdb_io)
+target_link_libraries(aqbrdb_cli PRIVATE aqbrdb_sql aqbrdb_exec aqbrdb_tree aqbrdb_cache aqbrdb_io)
 
 add_executable(aqbrdb_demo src/demo/aqbrdb_demo.cpp)
 target_include_directories(aqbrdb_demo PRIVATE ${PROJECT_SOURCE_DIR}/include)

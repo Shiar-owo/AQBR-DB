@@ -47,7 +47,7 @@ core::SlotId DataPage::insert(const char* data, core::Offset length) {
                 dir[idx].offset = dataOffset;
                 dir[idx].length = length;
                 --hdr.freeSlotCount;
-                return sid;
+                return idx;
             }
         }
     }
@@ -114,8 +114,8 @@ void DataPage::compact() {
 
         ++newHdr->slotCount;
         SlotDescriptor* newDir = reinterpret_cast<SlotDescriptor*>(temp + core::kPageSize) - newHdr->slotCount;
-        newDir[0].offset = newOffset;
-        newDir[0].length = oldDir[idx].length;
+        newDir[newHdr->slotCount - 1].offset = newOffset;
+        newDir[newHdr->slotCount - 1].length = oldDir[idx].length;
     }
 
     std::memcpy(m_data.data(), temp, core::kPageSize);

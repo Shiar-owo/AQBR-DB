@@ -202,13 +202,30 @@ Statement Parser::parseSelect() {
     }
 
     consume(TokenType::FROM);
+    // Parse the first table
+    sel.tables.push_back(expectIdentifier());
+
+    // Handle zero or more additional tables (either comma-separated or JOIN)
     while (true) {
-        sel.tables.push_back(expectIdentifier());
-        if (!match(TokenType::COMMA)) break;
+        if (match(TokenType::COMMA)) {
+            // Comma-separated table list (old-style join)
+            sel.tables.push_back(expectIdentifier());
+        } else if (match(TokenType::JOIN)) {
+            // Explicit JOIN
+            sel.tables.push_back(expectIdentifier());
+            consume(TokenType::ON);
+            // Parse the join condition (which is a WhereCondition)
+            WhereCondition joinCond = parseWhereCondition();
+            sel.conditions.push_back(joinCond);
+        } else {
+            break;
+        }
     }
 
+    // Handle WHERE clause (if any)
     if (m_pos < m_tokens.size() && m_tokens[m_pos].type == TokenType::WHERE) {
-        sel.conditions = parseWhereClause();
+        auto whereConditions = parseWhereClause();
+        sel.conditions.insert(sel.conditions.end(), whereConditions.begin(), whereConditions.end());
     }
 
     if (m_pos < m_tokens.size() && m_tokens[m_pos].type == TokenType::ORDER) {
